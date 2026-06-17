@@ -1,0 +1,14 @@
+[
+    {
+        "event": "phone_detected",
+        "timestamp": "2026-06-11T10:30:00"
+    },
+    {
+        "event": "face_missing",
+        "timestamp": "2026-06-11T10:35:00"
+    },
+    {
+        "event": "multiple_persons",
+        "timestamp": "2026-06-11T10:40:00"
+    }
+]
